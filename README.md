@@ -2,23 +2,27 @@
 
 # Swaraj Chandra Reddy M
 
-**Software Engineer at [DexaMinds](https://dexaminds.com/)** · Backend · Full-Stack · Applied AI · Hyderabad, India
+**Software Engineer at [DexaMinds](https://dexaminds.com/)** · Full-Stack · Backend · Applied AI · Hyderabad, India
 
 [Portfolio](https://swarajreddy10.github.io/) · [Resume (PDF)](https://swarajreddy10.github.io/Swarajreddy_Software_Engineer.pdf) · [LinkedIn](https://linkedin.com/in/swarajreddy) · [Email](mailto:swarajchandra22@gmail.com) · [Medium](https://medium.com/@swaraj.c)
 
 </div>
 
-Hello, I'm Swaraj. I build backend systems in Go, PostgreSQL, and AWS, with React on top. I research before I build and measure before I change, and I work daily with Claude Code, Codex, and Cursor, checking their output with tests and benchmarks.
+**I build software people can rely on.**
 
-Open to backend, full-stack, platform, and AI engineering roles: remote, hybrid, or on-site. Write to [swarajchandra22@gmail.com](mailto:swarajchandra22@gmail.com).
+I work across backend systems, web products, and applied AI. I start with what people need, let evidence guide my decisions, and own my work from design to operation.
+
+I use AI in the products I build and in how I build them, and I take responsibility for what it produces. I enjoy learning unfamiliar systems, explaining complex ideas simply, and working with cross-functional teams that challenge my thinking.
+
+Open to full-stack, backend, platform, and AI engineering roles: remote, hybrid, or on-site. Write to [swarajchandra22@gmail.com](mailto:swarajchandra22@gmail.com).
 
 ## Selected results
 
-At DexaMinds I started and own the two Go services of SpotMyJob's job-data pipeline.
+At DexaMinds I started and own the 2 Go microservices behind SpotMyJob's job-data pipeline, and I contribute to its job-search service.
 
-- **64%** higher throughput with no new infrastructure, after I resized a stage on measured database load.
+- **64%** higher throughput with no new infrastructure, after CloudWatch metrics showed a stage was waiting on database round trips, not CPU.
+- **66%** smaller vector search index, by moving pgvector to half precision, with recall almost unchanged (98.2% vs. 98.3%).
 - **88%** fewer requests per job-board sweep, after I proved, field by field, that a list endpoint already returned the data per-item calls fetched.
-- Faster vector ingestion on QA, with a half-precision HNSW index that kept 98.2% recall@10.
 
 The [portfolio](https://swarajreddy10.github.io/) has the case studies: SpotMyJob, a client's healthcare document platform, and ResumeCanvas.
 
