@@ -8,7 +8,7 @@
 
 </div>
 
-**I build software people can rely on.**
+**I'm the engineer who finds out why.**
 
 I work across backend systems, web products, and applied AI. I start with what people need, let evidence guide my decisions, and own my work from design to operation.
 
