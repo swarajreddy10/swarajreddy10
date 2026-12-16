@@ -8,7 +8,7 @@
 
 </div>
 
-**I'm the engineer who finds out why.**
+**Curious enough to start something new, careful enough to finish it.**
 
 I work across backend systems, web products, and applied AI. I start with what people need, let evidence guide my decisions, and own my work from design to operation.
 
@@ -18,7 +18,7 @@ Open to full-stack, backend, platform, and AI engineering roles: remote, hybrid,
 
 ## Selected results
 
-At DexaMinds I started and own the 2 Go microservices behind SpotMyJob's job-data pipeline, and I contribute to its job-search service.
+At DexaMinds I started and own the 2 greenfield Go microservices behind SpotMyJob's job-data pipeline, and I contribute to its job-search service.
 
 - **64%** higher throughput with no new infrastructure, after CloudWatch metrics showed a stage was waiting on database round trips, not CPU.
 - **66%** smaller vector search index, by moving pgvector to half precision, with recall almost unchanged (98.2% vs. 98.3%).
