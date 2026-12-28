@@ -1,6 +1,6 @@
 <div align="center">
 
-# Swaraj Chandra Reddy M
+# Swaraj Chandra Reddy Mamidi
 
 **Software Engineer at [DexaMinds](https://dexaminds.com/)** · Full-Stack · Backend · Applied AI · Hyderabad, India
 
