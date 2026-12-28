@@ -1,6 +1,6 @@
-# Markdown style and links on every push to main and every pull request. The claim check needs the private
-# career toolkit, so it runs there (daily, on a checkout of this repository) and in this
-# repository's pre-commit hook. Actions are pinned to full commit SHAs.
+# Markdown style on every push to main and every pull request. The private career toolkit
+# checks this README's web links (weekly) and its claims (daily, and in this repository's
+# pre-commit hook). Actions are pinned to full commit SHAs.
 name: Checks
 
 on:
@@ -20,8 +20,3 @@ jobs:
           persist-credentials: false
       - name: Markdown
         uses: DavidAnson/markdownlint-cli2-action@696eb3f2509270d7b882d2aa68347bc676e7af34 # v25.0.0
-      - name: Links
-        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
-        with:
-          args: --no-progress README.md
-          fail: true
