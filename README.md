@@ -24,7 +24,7 @@ At DexaMinds I started and own the 2 greenfield Go microservices behind SpotMyJo
 - **66%** smaller vector search index, by moving pgvector to half precision, with recall almost unchanged (98.2% vs. 98.3%).
 - **88%** fewer requests per job-board sweep, after I proved, field by field, that a list endpoint already returned the data per-item calls fetched.
 
-The [portfolio](https://swarajreddy10.github.io/) has the case studies: SpotMyJob, a DexaMinds client's healthcare platform, and ResumeCanvas.
+The [portfolio](https://swarajreddy10.github.io/) has the case studies: SpotMyJob, a DexaMinds healthcare platform, and ResumeCanvas.
 
 ## Projects and writing
 
