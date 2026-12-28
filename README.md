@@ -21,7 +21,7 @@ Open to full-stack, backend, platform, and AI engineering roles: remote, hybrid,
 At DexaMinds I started and own the 2 greenfield Go microservices behind the job-data pipeline of SpotMyJob, a job-search platform, and I contribute to its job-search service.
 
 - **64%** more jobs processed in the same time, with no new infrastructure, after CloudWatch metrics showed the work was waiting on the database, not CPU.
-- **66%** smaller semantic search index, by storing pgvector embeddings at half precision, with search quality almost unchanged (recall 98.2% vs. 98.3%).
+- **66%** smaller semantic search index, by storing pgvector embeddings at half precision, with search quality held (recall 98.2% vs. 98.3%).
 - **88%** fewer API requests to collect a job board's jobs, after I proved, field by field, that one list request already returned the data fetched job by job.
 
 The [portfolio](https://swarajreddy10.github.io/) has the case studies: SpotMyJob, a DexaMinds healthcare platform, and ResumeCanvas.
