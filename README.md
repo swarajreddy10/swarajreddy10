@@ -20,11 +20,11 @@ Open to full-stack, backend, platform, and AI engineering roles: remote, hybrid,
 
 At DexaMinds I started and own the 2 greenfield Go microservices behind SpotMyJob's job-data pipeline, and I contribute to its job-search service.
 
-- **64%** higher throughput with no new infrastructure, after CloudWatch metrics showed a stage was waiting on database round trips, not CPU.
+- **64%** more throughput with no new infrastructure, after CloudWatch metrics showed a stage was waiting on database round trips, not CPU.
 - **66%** smaller vector search index, by moving pgvector to half precision, with recall almost unchanged (98.2% vs. 98.3%).
 - **88%** fewer requests per job-board sweep, after I proved, field by field, that a list endpoint already returned the data per-item calls fetched.
 
-The [portfolio](https://swarajreddy10.github.io/) has the case studies: SpotMyJob, a client's healthcare document platform, and ResumeCanvas.
+The [portfolio](https://swarajreddy10.github.io/) has the case studies: SpotMyJob, a DexaMinds client's healthcare platform, and ResumeCanvas.
 
 ## Projects and writing
 
@@ -43,8 +43,12 @@ The [portfolio](https://swarajreddy10.github.io/) has the case studies: SpotMyJo
 
 </div>
 
-Go (Golang) · TypeScript · SQL · Python · Microservices · REST APIs · Event-driven architecture · Node.js · PostgreSQL · pgvector · MongoDB · AWS (ECS, SQS, EventBridge, Step Functions, CloudWatch) · Terraform · Docker · GitHub Actions · LLM integration · React · Next.js
+Go (Golang) · TypeScript · SQL · Python · Microservices · REST APIs · Event-Driven Architecture · Node.js · PostgreSQL · pgvector · MongoDB · AWS (ECS, SQS, EventBridge, Step Functions, CloudWatch) · Terraform · Docker · GitHub Actions · LLM Integration · React · Next.js
 
 ## Education
 
-**GITAM University**, B.Tech in Computer Science, 2021 to 2025, CGPA 8.2/10 · [IBM Full Stack Software Developer](https://www.credly.com/badges/e83c9a88-fb50-4984-a905-68217cc76d9f/public_url) · [AWS Academy Graduate: Cloud Architecting](https://www.credly.com/badges/43e4a6d2-618f-4003-8a97-f6a773be09d5/public_url) · [MongoDB Python Developer Path](https://ti-user-certificates.s3.amazonaws.com/ae62dcd7-abdc-4e90-a570-83eccba49043/2fef1e9a-2ef7-45ea-bdf7-9fde67df65a8-swaraj-chandra-reddy-m-2b64be3a-1a61-4210-9354-4051d4ad0677-certificate.pdf)
+**GITAM University**, B.Tech in Computer Science, Aug 2021 to Jun 2025, CGPA 8.2/10
+
+## Certifications
+
+[IBM Full Stack Software Developer](https://www.credly.com/badges/e83c9a88-fb50-4984-a905-68217cc76d9f/public_url) · [AWS Academy Graduate: Cloud Architecting](https://www.credly.com/badges/43e4a6d2-618f-4003-8a97-f6a773be09d5/public_url) · [MongoDB Python Developer Path](https://ti-user-certificates.s3.amazonaws.com/ae62dcd7-abdc-4e90-a570-83eccba49043/2fef1e9a-2ef7-45ea-bdf7-9fde67df65a8-swaraj-chandra-reddy-m-2b64be3a-1a61-4210-9354-4051d4ad0677-certificate.pdf)
